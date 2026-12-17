@@ -7,13 +7,23 @@
     </title>
     <description>
         <en><![CDATA[
-Have your animals started levitating in their pens? No wings, no pilots license, no explanation - just livestock hanging around in the air like gravity is optional.
+Fixes pen animals that float in mid-air above sloped or uneven ground, so they stand on the terrain again.
 
-You're Grounded fixes that. It gives floating animals a firm reminder that hooves belong on grass, not several meters above it.
+Have your animals started levitating in their pens? No wings, no pilot's license, no explanation - only livestock hanging in the air as if gravity were optional.
 
-The mod fixes a issue where animals placed in pens on steep or uneven terrain can fail to find the ground because the placement raycast distance is too short. You're Grounded increases that distance when husbandries load, so animals can snap back down to the terrain where they belong.
+The game places each animal by looking down from the pen for the ground, but only so far. Where the ground under a pen drops away further than that, the animals at the low end stay up in the air - in the base game too, with no mod involved. You're Grounded lets every pen look much further down, so its animals find the ground again.
 
-Works with any animal pen: base game, DLC, or modded. No setup, just install and it gives your animals a stern reminder that gravity exists.]]></en>
+Features:
+- Floating animals land - animals at the low end of a sloped or uneven pen stand on the ground again
+- Works with every animal pen - base game, DLC and modded pens alike
+- Grounded animals stay put - animals that already stood on the ground do not move
+- Fixed as each pen loads - when you load your savegame, and when you place a new pen
+- Nothing to set up - no settings and no key bindings
+- Nothing is saved - the mod writes no savegame data, so you can add or remove it at any time
+- Multiplayer supported
+
+Source: https://github.com/rittermod/FS25_YoureGrounded
+]]></en>
     </description>
     <iconFilename>icon_YoureGrounded.dds</iconFilename>
     <extraSourceFiles>

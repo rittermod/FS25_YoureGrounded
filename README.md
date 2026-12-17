@@ -1,58 +1,26 @@
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest_Release-orange?style=for-the-badge&logo=github)](https://github.com/rittermod/FS25_YoureGrounded/releases/latest/download/FS25_YoureGrounded.zip)
+
 # You're Grounded
 
-Have your animals started levitating in their pens? No wings, no pilot's license, no explanation - just livestock hanging around in the air like gravity is optional.
+Fixes pen animals that float in mid-air above sloped or uneven ground, so they stand on the terrain again.
 
-You're Grounded fixes that. It gives floating animals a firm reminder that hooves belong on grass, not several meters above it.
+Have your animals started levitating in their pens? No wings, no pilot's license, no explanation - only livestock hanging in the air as if gravity were optional.
+
+The game places each animal by looking down from the pen for the ground, but only so far. Where the ground under a pen drops away further than that, the animals at the low end stay up in the air - in the base game too, with no mod involved. You're Grounded lets every pen look much further down, so its animals find the ground again.
 
 ## Features
 
-- Fixes husbandry animals that float above sloped or uneven terrain
-- Increases the placement raycast distance when husbandries load, so animals snap back down to the ground
-- Works with any animal pen: base game, DLC, or modded
-- No setup required - just install and go
-
-## How It Works
-
-FS25 positions each pen animal by raycasting straight down from the navmesh onto the pen's positioning floor, but only within the pen's `placementRaycastDistance`. When a pen's flat navmesh sits more than that distance above the terrain at the low end of a slope, the raycast finds no floor and the animal stays stuck at navmesh height - "flying".
-
-You're Grounded raises that raycast distance on every husbandry as it loads, so animals can find the terrain and settle where they belong.
-
-## Installation
-
-### From GitHub Releases
-1. Download the latest release from [Releases](https://github.com/rittermod/FS25_YoureGrounded/releases)
-2. Place the `.zip` file in your mods folder:
-   - **Windows**: `%USERPROFILE%\Documents\My Games\FarmingSimulator2025\mods\`
-   - **macOS**: `~/Library/Application Support/FarmingSimulator2025/mods/`
-3. Enable the mod in-game
-
-### Manual Installation
-1. Clone or download this repository
-2. Copy the `FS25_YoureGrounded` folder to your mods folder
-3. Enable the mod in-game
-
-## Usage
-
-Install and enable the mod, then load your savegame. Floating animals are corrected automatically the next time their pen loads - no keybindings or menus to configure.
-
-## Compatibility
-
-- **Game Version**: Farming Simulator 25
-- **Multiplayer**: Supported
-- **Platform**: PC (Windows/macOS)
+- **Floating animals land** - animals at the low end of a sloped or uneven pen stand on the ground again
+- **Works with every animal pen** - base game, DLC and modded pens alike
+- **Grounded animals stay put** - animals that already stood on the ground do not move
+- **Fixed as each pen loads** - when you load your savegame, and when you place a new pen
+- **Nothing to set up** - no settings and no key bindings
+- **Nothing is saved** - the mod writes no savegame data, so you can add or remove it at any time
+- **Multiplayer supported**
 
 ## Changelog
 
-### 1.0.0.0
-- Initial release
-
-## License
-
-This mod is provided as-is for personal use with Farming Simulator 25.
-
-## Credits
-
-- **Author**: [Ritter](https://github.com/rittermod)
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## Support
 
